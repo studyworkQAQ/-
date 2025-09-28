@@ -1,0 +1,17 @@
+{
+    "project_name": "智慧工地建设",
+    "start_month": "25年6月",
+    "end_month": "25年10月",
+    "employees": [
+        {
+            "name": "张三",
+            "subject": "智慧工地建设",
+            "attendance_days": 19
+        },
+        {
+            "name": "李四",
+            "subject": "智慧工地建设",
+            "attendance_days": "18-23"
+        }
+    ]
+}
